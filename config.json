@@ -1,0 +1,9 @@
+{
+  "arm_lo": 2.0,
+  "arm_hi": 2.0,
+  "fire_lo": 4.0,
+  "fire_hi": 0.0,
+  "top_n": 300,
+  "extra_codes": [],
+  "ntfy_topic": "여기에-내-알림주제-입력"
+}
